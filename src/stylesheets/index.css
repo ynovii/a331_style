@@ -1,0 +1,801 @@
+@charset "UTF-8";
+.header {
+  background-image: url(../images/bg_header.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 1024px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header__container {
+  width: 1520px;
+  height: 710px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header__menu {
+  background-image: url(../images/bg_menu\ \(1\).svg);
+  max-width: 1520px;
+  height: 80px;
+  border-radius: 50px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding-right: 60px;
+  margin: 0 auto;
+  position: fixed;
+  top: 53px;
+  width: 100%;
+  z-index: 1000;
+}
+
+.header__menu-inner {
+  margin: 0 auto;
+}
+
+.header__nav a {
+  color: black;
+  text-decoration: none;
+  margin: 32px;
+  text-underline-offset: 4px;
+}
+.header__nav a:hover {
+  text-decoration: underline;
+}
+
+.header__text {
+  margin-top: auto;
+  margin-bottom: 5%;
+  max-width: 500px;
+  color: white;
+}
+
+.header__title {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.content {
+  background-color: #FFFFFF;
+  border-radius: 50px;
+  margin-top: -5%;
+  justify-content: center;
+  display: flex;
+  padding-top: 5%;
+}
+
+.content__container {
+  display: flex;
+  min-width: 1520px;
+}
+
+.content__logo {
+  width: 120px;
+  height: 110px;
+}
+
+.content__text {
+  max-width: 947px;
+}
+
+.content__title {
+  font-size: 48px;
+  color: #000;
+  font-weight: 700;
+}
+
+.content__description {
+  padding-top: 3%;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1.4;
+  max-width: 947px;
+  padding-right: 6%;
+}
+
+.content__characteristics {
+  display: flex;
+  gap: 45px;
+}
+
+.content__characteristic {
+  display: flex;
+  flex-direction: column;
+  margin-top: 5%;
+}
+
+.characteristics__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.cost__ikon {
+  width: 53px;
+  height: 53px;
+}
+
+.contant__images {
+  display: flex;
+  justify-content: center;
+  gap: 2%;
+  margin: 5%;
+}
+
+.contant__image {
+  position: relative;
+  width: 626px;
+  height: 445px;
+  border-radius: 30px;
+}
+
+.contant__bg1 {
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  background-image: url(../images/bg1__content.png);
+}
+
+.contant__up1 {
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(../images/up.png);
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+.contant__up1:hover {
+  opacity: 0;
+}
+
+.contant__bg2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/bg2.png);
+}
+
+.contant__up2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  background-position: center;
+  background-size: cover;
+  transition: opacity 0.4s ease;
+  background-image: url(../images/Frame\ 948.png);
+}
+
+.contant__up2:hover {
+  opacity: 0;
+}
+
+.contant__bg3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/generated-image\ -\ 2025-12-21T132717.568\ 4.png);
+}
+
+.contant__up3 {
+  position: absolute;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  background-image: url(../images/Frame\ 949.png);
+}
+
+.contant__up3:hover {
+  opacity: 0;
+}
+
+.contant__bg4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/generated-image\ -\ 2025-12-21T133844.455\ 5.png);
+}
+
+.contant__up4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+  background-image: url(../images/Frame\ 950.png);
+}
+
+.contant__up4:hover {
+  opacity: 0;
+}
+
+.contant__bg5 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/generated-image\ -\ 2025-12-21T132908.606\ 4.png);
+}
+
+.contant__up5 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+  background-image: url(../images/Frame\ 951.png);
+}
+
+.contant__up5:hover {
+  opacity: 0;
+}
+
+.contant__bg6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/generated-image\ -\ 2025-12-21T133414.972\ 6.png);
+}
+
+.contant__up6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+  background-image: url(../images/Frame\ 954.png);
+}
+
+.contant__up6:hover {
+  opacity: 0;
+}
+
+.contant__bg7 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/Airbrush-image-extender\ \(1\)\ 5.png);
+}
+
+.contant__up7 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+  background-image: url(../images/Frame\ 952\ \(1\).png);
+}
+
+.contant__up7:hover {
+  opacity: 0;
+}
+
+.contant__bg8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  border-radius: 30px;
+  background-image: url(../images/Airbrush-image-extender\ \(2\)\ 5.png);
+}
+
+.contant__up8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+  background-image: url(../images/Frame\ 953.png);
+}
+
+.contant__up8:hover {
+  opacity: 0;
+}
+
+.cost__title {
+  font-weight: 700;
+  padding-bottom: 4%;
+  font-size: 24px;
+}
+
+.cost__description {
+  font-size: 24px;
+  font-weight: 300;
+  padding-bottom: 4%;
+}
+
+.mobile-nav-container {
+  display: none;
+}
+
+/* --- TABLET ADAPTATION (1200px - 769px) --- */
+@media screen and (max-width: 1200px) {
+  /* 1. Настройка Шапки (Header) */
+  .header {
+    min-height: auto; /* Убираем огромную высоту */
+    height: 800px; /* Фиксируем комфортную высоту для планшета */
+    background-size: cover; /* Фон заполняет всё пространство */
+    align-items: flex-start; /* Поднимаем контент выше */
+    padding-top: 150px;
+  }
+  .header__container {
+    width: 100%; /* Убираем 1520px */
+    min-width: 0;
+    height: auto;
+    padding: 0 40px; /* Отступы по бокам */
+    box-sizing: border-box;
+  }
+  /* Меню-таблетка (оставляем, но уменьшаем) */
+  .header__menu {
+    width: 90%; /* Адаптивная ширина */
+    max-width: 960px;
+    left: 50%;
+    transform: translateX(-50%); /* Центруем фиксированное меню */
+    top: 30px;
+    padding-right: 30px; /* Чуть меньше отступ */
+  }
+  /* Скрываем мобильные элементы на планшете */
+  .mobile-nav-container {
+    display: none;
+  }
+  .header__title h1 {
+    font-size: 52px; /* Чуть меньше гигантского десктопного */
+  }
+  /* 2. Настройка Контента (Content) */
+  .content {
+    margin-top: -50px;
+  }
+  .content__container {
+    min-width: 0;
+    width: 100%;
+    padding: 50px 40px; /* Внутренние отступы */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row; /* Оставляем в ряд: Текст слева, Характеристики справа */
+    justify-content: space-between;
+    gap: 30px;
+  }
+  /* Левая колонка (Текст) */
+  .content__text {
+    max-width: 55%; /* Занимает чуть больше половины */
+  }
+  .content__title {
+    font-size: 36px;
+  }
+  .content__description {
+    font-size: 18px; /* Уменьшаем шрифт описания для планшета */
+    padding-right: 0;
+  }
+  /* Правая колонка (Характеристики как на Frame 74) */
+  .content__characteristic {
+    width: 35%; /* Правая колонка */
+    margin-top: 0; /* Убираем отступ сверху */
+    display: flex;
+    flex-direction: column; /* Выстраиваем характеристики ВЕРТИКАЛЬНО */
+    gap: 25px; /* Отступы между пунктами */
+  }
+  .content__characteristics {
+    display: flex;
+    flex-direction: row; /* Иконка слева, текст справа */
+    align-items: flex-start;
+    gap: 15px;
+    border: none; /* Убираем границы если они были */
+    padding: 0;
+  }
+  /* Включаем иконки обратно (если они были скрыты) */
+  .cost__ikon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    min-width: 40px; /* Чтобы не сплющило */
+  }
+  .cost__ikon img {
+    width: 100%;
+    height: 100%;
+  }
+  .characteristics__text {
+    flex-direction: column; /* Заголовок над значением */
+    align-items: flex-start;
+  }
+  .cost__title {
+    font-size: 18px;
+    margin-bottom: 5px;
+    padding-bottom: 0;
+  }
+  .cost__description {
+    font-size: 16px;
+    text-align: left;
+    padding-bottom: 0;
+  }
+  /* 3. Картинки (Images) */
+  .contant__images {
+    padding: 0 40px;
+    margin: 40px 0;
+    gap: 20px;
+  }
+  .contant__image {
+    width: 50%; /* Две картинки в ряд */
+    height: 320px; /* Уменьшенная высота */
+  }
+}
+/* --- TABLET PORTRAIT ADAPTATION (992px - 769px) --- */
+@media screen and (max-width: 992px) {
+  /* 1. ШАПКА: Переключаемся на Бургер-меню */
+  /* На этом размере обычное меню уже не влезает */
+  .header__menu {
+    display: none !important; /* Скрываем десктопное меню */
+  }
+  .mobile-nav-container {
+    display: flex; /* Показываем мобильную навигацию */
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    padding: 0 40px; /* Отступы как на планшете */
+    box-sizing: border-box;
+    z-index: 100;
+  }
+  /* Логотип-стрелка чуть больше чем на телефоне */
+  .mobile-logo svg {
+    width: 60px;
+    height: 60px;
+  }
+  /* Бургер чуть больше */
+  .mobile-burger {
+    width: 60px;
+    height: 60px;
+  }
+  /* Настраиваем высоту шапки */
+  .header {
+    height: 700px;
+    padding-top: 0;
+    justify-content: center; /* Центруем контент шапки */
+  }
+  .header__container {
+    justify-content: center;
+    padding-bottom: 50px;
+  }
+  .header__title h1 {
+    font-size: 48px; /* Средний размер заголовка */
+    text-align: center;
+  }
+  .header__text {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  /* 2. КОНТЕНТ: Сохраняем структуру Frame 74 (2 колонки) */
+  .content__container {
+    flex-direction: row; /* Текст и Характеристики рядом */
+    padding: 40px 30px;
+    gap: 20px; /* Уменьшаем расстояние между колонками */
+  }
+  .content__title {
+    font-size: 32px; /* Чуть меньше */
+  }
+  .content__description {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  /* Правая часть (Характеристики - Столбик) */
+  .content__characteristic {
+    width: 45%;
+    margin-top: 10px; /* Чуть опускаем, чтобы выровнять с текстом */
+    gap: 20px;
+  }
+  .content__characteristics {
+    /* Иконка слева, текст справа */
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  /* Иконки видимы и немного уменьшены */
+  .cost__ikon {
+    display: block;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+  }
+  .cost__ikon img {
+    width: 100%;
+    height: 100%;
+  }
+  /* Текст характеристик (Заголовок над значением) */
+  .characteristics__text {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cost__title {
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #000;
+  }
+  .cost__description {
+    font-size: 15px;
+    font-weight: 300;
+    text-align: left;
+  }
+  /* 3. КАРТИНКИ */
+  .contant__images {
+    margin: 30px 30px;
+    gap: 20px;
+  }
+  .contant__image {
+    height: 280px; /* Высота под планшет */
+  }
+}
+@media screen and (max-width: 768px) {
+  body, html {
+    width: 100%;
+    overflow-x: hidden;
+  }
+  .header {
+    background-image: url(../images/bg__mobile.png);
+    background-position: center bottom;
+    background-size: cover;
+    min-height: 650px;
+    height: auto;
+    align-items: flex-end;
+    padding-bottom: 60px;
+  }
+  .header__container {
+    width: 100%;
+    min-width: 0;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+  .header__text {
+    text-align: center;
+    margin-bottom: 190px;
+  }
+  .header__menu {
+    display: none;
+  }
+  .mobile-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    padding: 0 24px;
+    box-sizing: border-box;
+    z-index: 10;
+  }
+  .mobile-burger {
+    width: 56px;
+    height: 56px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  .burger-lines {
+    width: 22px;
+    height: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .burger-lines span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #000;
+    border-radius: 2px;
+  }
+  .header__title h1 {
+    font-size: 36px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+  }
+  .header__description p {
+    font-size: 16px;
+    line-height: 1.4;
+    padding: 0 10px;
+  }
+  .content {
+    border-radius: 30px;
+    padding-top: 50px;
+    padding-bottom: 40px;
+  }
+  .content__container {
+    flex-direction: column;
+    min-width: 0;
+    padding: 0 20px;
+  }
+  .content__logo {
+    margin-bottom: 5px;
+    display: none;
+  }
+  .content__title {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+  .content__description {
+    font-size: 16px;
+    padding-right: 0;
+    margin-bottom: 30px;
+    text-align: left;
+  }
+  .content__characteristic {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .content__characteristics {
+    flex-direction: row;
+    align-items: center;
+    padding: 15px 0;
+    margin: 0;
+    gap: 0;
+  }
+  .cost__ikon {
+    display: none;
+  }
+  .characteristics__text {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+  }
+  .cost__title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1A1A1A;
+  }
+  .cost__description {
+    font-size: 16px;
+    padding-bottom: 0;
+    text-align: right;
+    color: #1A1A1A;
+  }
+  .contant__images {
+    flex-direction: column;
+    margin: 30px 20px;
+    gap: 20px;
+  }
+  .contant__image {
+    width: 100%;
+    height: 240px;
+    border-radius: 20px;
+  }
+  .contant__up1, .contant__up2, .contant__up3, .contant__up4,
+  .contant__up5, .contant__up6, .contant__up7, .contant__up8 {
+    background-size: cover;
+  }
+  .contant__bg1, .contant__bg2, .contant__bg3, .contant__bg4,
+  .contant__bg5, .contant__bg6, .contant__bg7, .contant__bg8 {
+    display: none;
+  }
+  .mobile-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    z-index: 100;
+  }
+  .simple-dropdown {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background-color: #FFFFFF;
+    width: 160px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    flex-direction: column;
+    gap: 15px;
+    z-index: 101;
+  }
+  .simple-dropdown.show {
+    display: flex;
+  }
+  .simple-dropdown a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+  }
+  .simple-dropdown a:last-child {
+    border-bottom: none;
+  }
+  .header__menu {
+    display: none !important;
+  }
+}/*# sourceMappingURL=index.css.map */
